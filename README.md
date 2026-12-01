@@ -4,10 +4,10 @@
 
 ## Публикация
 
-- Домен: https://vershina43.ru/
+- Домен: https://chisto043.ru/
 - Репозиторий: https://github.com/radzun9080002222-ship-it/vershina43
 - Публикация: Yandex Cloud Object Storage, workflow deploy-yandex-cloud.yml из ветки `main`.
-- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `vershina43.ru`.
+- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `chisto043.ru`.
 - Текущее состояние DNS/SSL/аналитики — в начале MEMORY.md. Пока финальная проверка не завершена, рекламную готовность не считать подтверждённой.
 
 ## Запуск
