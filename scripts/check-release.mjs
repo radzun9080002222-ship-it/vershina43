@@ -21,7 +21,7 @@ assert.ok(calc.includes('const [area, setArea] = useState(25)'), 'Calculator mus
 assert.ok(calc.includes('calculateVisit(rate && area > 0 ? [rate * area] : [])'));
 const html = readFileSync('dist/index.html', 'utf8');
 const metrika = readFileSync('dist/metrika.js', 'utf8');
-assert.ok(metrika.includes('var id = 113731181;'), 'Wrong city counter');
+assert.ok(metrika.includes('var id = 114825072;'), 'Wrong city counter');
 for (const goal of ['click_phone','click_max','click_telegram','click_whatsapp','calc_interaction']) assert.ok(metrika.includes(goal), 'Missing goal event '+goal);
 assert.ok(html.includes('https://chisto043.ru/'));
 assert.ok(html.includes('Кирове'));

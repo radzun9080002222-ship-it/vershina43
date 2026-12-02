@@ -16,7 +16,7 @@ assert.equal([...home.matchAll(/href="\.\/sertifikat\/"/g)].length, 2);
 const services = home.match(/<section id="services"[\s\S]*?<\/section>/)?.[0] ?? "";
 assert.match(services, /<a href="\.\/sertifikat\/"[^>]*>[\s\S]*?Подарочный сертификат на уборку[\s\S]*?Подробнее[\s\S]*?<\/a>/);
 assert.ok(!home.includes("Подарите чистый дом"));
-assert.match(page, /src="\.\.\/metrika\.js\?v=cert-1"/);
+assert.match(page, /src="\.\.\/metrika\.js\?v=cert-2"/);
 for (const [, url] of page.matchAll(/(?:href|src)="(\.\.\/(?:assets|images)\/[^"]+)"/g)) {
   assert.ok(existsSync(resolve("dist/sertifikat", url)), url);
 }
@@ -44,8 +44,7 @@ for (const [i, [, href]] of buttons.entries()) {
   const event = { target: { closest: (selector) => selector.startsWith("a[") ? link : null } };
   calls.length = 0;
   handlers.forEach(cb => cb(event));
-  const goals = calls.map(call => call.slice(1));
-  assert.deepEqual(goals, [["reachGoal", "cert_order"], ["reachGoal", channels[i]]]);
+  assert.deepEqual(calls, [[114825072, "reachGoal", "cert_order"], [114825072, "reachGoal", channels[i]]]);
 }
 context.location.pathname = "/";
 calls.length = 0;

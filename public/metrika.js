@@ -1,5 +1,5 @@
 (function () {
-  var id = 113731181; // Dedicated Kirov counter, dima.radzun.
+  var id = 114825072; // Dedicated Kirov counter, dima.radzun.
   if (!id) return;
   window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
   window.ym.l = Date.now();

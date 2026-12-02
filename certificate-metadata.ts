@@ -22,7 +22,7 @@ export function certificateMetadata(): Plugin {
             .replace(/<link\b[^>]*rel="canonical"[^>]*>/gi, "")
             .replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/gi, "")
             .replace(/(src|href)="\.\/assets\//g, '$1="../assets/')
-            .replace(/src="(?:\.\/|\/)metrika\.js(?:\?[^"]*)?"/, 'src="../metrika.js?v=cert-1"');
+            .replace(/src="(?:\.\/|\/)metrika\.js(?:\?[^"]*)?"/, 'src="../metrika.js?v=cert-2"');
           return `<head>${common}<title>${certificateTitle}</title>
 <meta name="description" content="${certificateDescription}">
 <link rel="canonical" href="${canonical}">
