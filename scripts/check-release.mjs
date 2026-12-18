@@ -21,9 +21,9 @@ assert.ok(calc.includes('const [area, setArea] = useState(25)'), 'Calculator mus
 assert.ok(calc.includes('calculateVisit(rate && area > 0 ? [rate * area] : [])'));
 const html = readFileSync('dist/index.html', 'utf8');
 const metrika = readFileSync('dist/metrika.js', 'utf8');
-assert.ok(metrika.includes('var id = 114825072;'), 'Wrong city counter');
+assert.ok(metrika.includes('var id = 115181655;'), 'Wrong city counter');
 for (const goal of ['click_phone','click_max','click_telegram','click_whatsapp','calc_interaction']) assert.ok(metrika.includes(goal), 'Missing goal event '+goal);
-assert.ok(html.includes('https://chisto043.ru/'));
+assert.ok(html.includes('https://chisto-43.ru/'));
 assert.ok(html.includes('Кирове'));
 assert.ok(!/Воронеж|Балаших|Сочи|vershina-36|112470058/.test(html));
 for (const match of html.matchAll(/(?:src|href)=["']([^"']+)["']/g)) {
@@ -35,10 +35,10 @@ for (const match of html.matchAll(/(?:src|href)=["']([^"']+)["']/g)) {
 for (const file of ['CNAME', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'privacy.html', 'site.webmanifest', 'images/og-kirov.png']) {
   assert.ok(existsSync(`dist/${file}`), `Missing file ${file}`);
 }
-assert.equal(readFileSync('dist/CNAME', 'utf8').trim(), 'chisto043.ru');
+assert.equal(readFileSync('dist/CNAME', 'utf8').trim(), 'chisto-43.ru');
 for (const name of ['robots.txt', 'sitemap.xml', 'privacy.html']) {
   const text = readFileSync(`dist/${name}`, 'utf8');
-  assert.ok(text.includes('chisto043.ru'));
+  assert.ok(text.includes('chisto-43.ru'));
   assert.ok(!/vershina-36|Воронеж/.test(text));
 }
 for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);
