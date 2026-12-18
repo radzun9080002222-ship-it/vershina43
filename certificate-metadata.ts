@@ -29,6 +29,7 @@ export function certificateMetadata(): Plugin {
 <meta property="og:title" content="${certificateTitle}">
 <meta property="og:description" content="${certificateDescription}">
 <meta property="og:url" content="${canonical}">
+<meta property="og:image" content="https://${certificate.domain}/images/og-kirov.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Чисто — Вершина">
 </head>`;
